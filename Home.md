@@ -1,5 +1,3 @@
-# Welcome to the InStoKiloGram wiki! 
-
 [![Group 2.png](https://s10.postimg.org/lutqstuwp/Group_2.png)](https://postimg.org/image/gw68ear3p/)
 
 InStoKiloGram is an application (not yet, but the main idea is) for diet, ration and weight control. 
