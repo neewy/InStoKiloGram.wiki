@@ -18,16 +18,16 @@ pip install -r requirements.txt
 After PostgreSQL has been installed, open your django application.
 In the settings.py add the following settings:
 
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'instdb',
-        'USER': 'insto',
-        'HOST': 'localhost',
-        'PASSWORD': 'qwerty',
-        'PORT': '5433', #check the port your PostgreSQL server is running on
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql_psycopg2',
+            'NAME': 'instdb',
+            'USER': 'insto',
+            'HOST': 'localhost',
+            'PASSWORD': 'qwerty',
+            'PORT': '5433', #check the port your PostgreSQL server is running on
+        }
     }
-}
 
 After the settings were added, run the following commands in your command line:
 $ python manage.py makemigrations
