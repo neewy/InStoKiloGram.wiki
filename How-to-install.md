@@ -30,10 +30,10 @@ In the settings.py add the following settings:
     }
 
 After the settings were added, run the following commands in your command line:
-     $ python manage.py makemigrations
-     $ python manage.py migrate
+    python manage.py makemigrations
+    python manage.py migrate
 
 In order to enter the admin page for the first time, you need to create a superuser:
-     $ python manage.py createsuperuser
+    python manage.py createsuperuser
 
 Use your credentials to enter the admin page.
